@@ -1,8 +1,6 @@
-# Why grain graphs?
-
 Programmers struggle to solve performance problems using visualizations in existing OpenMP performance analysis tools. Existing tools visualize performance from a runtime system/thread-centric viewpoint that is disconnected with the fork-join program structure that programmers have in their minds. Most often, the only use programmers can extract from existing performance visualizations is to infer load balance on different cores.
 
-Existing visualizations characterize program execution on thread time-lines and function call graphs. Thread time-lines are bound by time and show that tasks execute in an unpredictable, runtime optimized order. Lack of familiar order makes it extremely difficult to infer parallelism trends and to compare parent and child task performance. Similarly, call-graphs treat grain execution as ordinary function calls to confuse programmers and provide limited sense of parallelism and program structure. 
+Existing visualizations predominantly use thread time-lines and function call graphs to characterize program execution. Thread time-lines are bound by time and show that tasks execute in an unpredictable, runtime optimized order. Lack of familiar order makes it extremely difficult to infer parallelism trends and to compare parent and child task performance. Similarly, call-graphs treat grain execution as ordinary function calls to confuse programmers and provide limited sense of parallelism and program structure. 
 
 Since OpenMP tasks are typically recursive and abundant in number, more time is spent hunting for tasks on thread timelines and function call graphs than on understanding the root cause of performance problems. Task performance analysis is further complicated since important debugging-friendly properties such as the critical path, schedule independent task identifiers and inlining notifiers are missing in existing visualizations.
 
