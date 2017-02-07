@@ -1,4 +1,4 @@
-# Structure
+## Structure
 
 The grain graph is a DAG constructed post-execution using profiled data. Nodes of the graph denote grains and runtime system operations, and edges denote control-flow. A grain is a task or for-loop chunk instance created during execution. To maintain a predictable programmer perspective, parent and child grains are placed in close proximity without timing as a placement constraint.
 
@@ -12,7 +12,7 @@ See the debut [paper](http://dl.acm.org/citation.cfm?id=2851156) and Ananya Mudd
 
 The grain graph is laid out hierarchically using [Sugiyama layout](http://ieeexplore.ieee.org/abstract/document/4308636/). The layout removes cycles, places nodes in layers, and prevents edge crossings. These features are essential to depict fork-join control-flow in an uncluttered manner to programmers.
 
-# Annotations and aggregations
+## Annotations and aggregations
 
 Properties and performance of grains measured during profiling are added as annotations on graph elements. These include standard metrics such as execution time, critical path, and memory system behavior such as cache miss ratios.
 
@@ -26,7 +26,7 @@ Some annotations are encoded as visual properties of graph elements for quick id
 
 <img src="figures/graph-small.png" width="600px">
 
-# Derived metrics pinpoint problems
+## Derived metrics pinpoint problems
 
 The graph structure is used to derive metrics such as work inflation, instantaneous parallelism, parallelization benefit, and load imbalance. Derived metrics are added as annotations to graph elements.
 
@@ -34,12 +34,12 @@ Derive metrics are used to pinpoint performance problems. For example, grains wh
 
 <img src="figures/graph-problems.png" width="450px">
 
-# Work-flow
+## Work-flow
 
 The grain graph has a default view that shows structure and annotations. Problem views highlight a single problem per view. Programmers cycle through problem views to pick problems to tackle. In problem views, problematic grains are readily identified since they are highlighted and non-problematic grains are dimmed. Clicking on a grain in any view opens up a separate window that shows its performance and properties.
 
 <img src="figures/graph-views.png" width="800px">
 
-# Success stories
+## Success stories
 
 Grain graphs helped understand and solve performance problems in poor performing programs from SPEC-OMP 2012, Parsec, and BOTS. See the debut [paper](http://dl.acm.org/citation.cfm?id=2851156) and Ananya Muddukrishna's [dissertation](http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-179670) to learn more.
