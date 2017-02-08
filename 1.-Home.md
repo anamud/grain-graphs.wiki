@@ -4,3 +4,4 @@ Grain graphs is a visualization method for OpenMP that connects performance prob
 
 ![](https://github.com/anamud/grain-graphs/wiki/figures/bots-sort-analysis.gif "Click image to zoom-in")
 
+Follow links in the sidebar to understand the method and motivation for grain graphs, and instructions to use the proof-of-concept prototype. 
