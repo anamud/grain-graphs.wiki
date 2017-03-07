@@ -1,0 +1,9 @@
+Grain graphs is in active development and there is a lot to be done. Here are top items in our TODO list:
+
+- An OMPT-based profiler that produces data required for grain graphs
+- Aggregation and filtering for viewing huge graphs
+- Cytoscape plugin for effcient navigation and analysis
+- A rigoruos testing framework
+- A standalone visualization tool
+- Ranking problems shown in views by improvement potential
+- Faster critical path enumeration
